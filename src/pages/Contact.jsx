@@ -1,5 +1,12 @@
 import { useState } from 'react'
-import { FiPhoneCall, FiMail, FiInstagram, FiMapPin, FiSend } from 'react-icons/fi'
+import {
+  FiPhoneCall,
+  FiMail,
+  FiInstagram,
+  FiMapPin,
+  FiSend,
+  FiYoutube,
+} from 'react-icons/fi'
 import { courses } from '../data/courses.js'
 import './Contact.css'
 
@@ -72,6 +79,20 @@ export default function Contact() {
                 <div><strong>mpsc_ranbhoomi
 </strong><small>इन्स्टाग्रामवर फॉलो करा</small></div>
               </a>
+              <a
+  href="https://www.youtube.com/@MPSCरणभूमी"
+  target="_blank"
+  rel="noreferrer"
+  className="contact-info__item"
+>
+  <span className="contact-info__icon">
+    <FiYoutube />
+  </span>
+  <div>
+    <strong>MPSC रणभूमी</strong>
+    <small>YouTube वर आमचे व्हिडिओ पाहा</small>
+  </div>
+</a>
               <div className="contact-info__item contact-info__item--static">
                 <span className="contact-info__icon"><FiMapPin /></span>
                 <div><strong>महाराष्ट्र, भारत</strong><small>ऑनलाइन बॅचेस — सर्व महाराष्ट्रातून प्रवेश</small></div>

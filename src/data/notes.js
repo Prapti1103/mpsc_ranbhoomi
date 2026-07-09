@@ -1,49 +1,47 @@
-// Demo notes library.
-// HOW TO ADD A REAL PDF: put the file in /public/notes/ (create the folder) and set
-// `fileUrl` to "/notes/your-file.pdf". Until then, `fileUrl` is left blank and the
-// card shows a "लवकरच उपलब्ध" (coming soon) badge instead of a dead download link.
+import partsOfSpeechPdf from "../assets/notes/parts-of-speech.pdf";
+import articlesPdf from "../assets/notes/articles.pdf";
 
 export const notes = [
   {
-    id: 'n1',
-    subject: 'इंग्रजी व्याकरण',
-    title: 'Tenses — हस्तलिखित नोट्स (Demo)',
-    pages: 6,
-    fileUrl: '',
+    id: "n1",
+    subject: "English Grammar",
+    title: "Parts of Speech",
+    pages: 12,
+    fileUrl: partsOfSpeechPdf,
   },
   {
-    id: 'n2',
-    subject: 'इतिहास',
-    title: 'आधुनिक भारताचा इतिहास — सारांश नोट्स (Demo)',
+    id: "n2",
+    subject: "English Grammar",
+    title: "Articles",
     pages: 8,
-    fileUrl: '',
+    fileUrl: articlesPdf,
   },
   {
-    id: 'n3',
-    subject: 'भूगोल व अर्थशास्त्र',
-    title: 'महाराष्ट्राचा भूगोल — हस्तलिखित नोट्स (Demo)',
-    pages: 5,
-    fileUrl: '',
+    id: "n3",
+    subject: "History",
+    title: "Modern India Notes",
+    pages: 8,
+    fileUrl: "",
   },
   {
-    id: 'n4',
-    subject: 'राज्यशास्त्र व बुद्धिमत्ता',
-    title: 'राज्यघटना ठळक मुद्दे — Demo नोट्स',
+    id: "n4",
+    subject: "Polity",
+    title: "Indian Constitution Notes",
     pages: 7,
-    fileUrl: '',
+    fileUrl: "",
   },
   {
-    id: 'n5',
-    subject: 'मराठी व्याकरण',
-    title: 'समास व अलंकार — हस्तलिखित नोट्स (Demo)',
+    id: "n5",
+    subject: "Marathi Grammar",
+    title: "Samas & Alankar",
     pages: 4,
-    fileUrl: '',
+    fileUrl: "",
   },
   {
-    id: 'n6',
-    subject: 'सामान्य ज्ञान',
-    title: 'चालू घडामोडी — मासिक सारांश (Demo)',
+    id: "n6",
+    subject: "Current Affairs",
+    title: "Monthly Current Affairs",
     pages: 10,
-    fileUrl: '',
+    fileUrl: "",
   },
-]
+];

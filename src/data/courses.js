@@ -1,7 +1,7 @@
 import posterMahasangram from '../assets/poster-mahasangram.jpg'
 import posterRanbhoomi from '../assets/poster-ranbhoomi.jpg'
 import posterSpokenEnglish from '../assets/poster-spoken-english.jpg'
-
+import posterEnglishGrammar from '../assets/poster-grammer.jpg'
 export const courses = [
   {
     slug: 'mahasangram-batch-2026',
@@ -57,6 +57,38 @@ export const courses = [
     idealFor: 'सरळसेवा भरती व MPSC स्पर्धा परीक्षा देणारे विद्यार्थी ज्यांना इंग्रजीची भीती वाटते',
   },
   {
+  slug: 'english-grammar-batch-2026',
+  badge: 'Admission Open',
+  image: posterEnglishGrammar,
+  title: 'English Grammar Batch 2026',
+  tagline: 'Complete English Grammar from Basic to Advanced',
+
+  summary:
+    'Comprehensive English Grammar Batch specially designed for MPSC, Talathi, Police Bharti, Gramsevak, Health Department, Vanrakshak and all Saralseva examinations.',
+
+  instructor: 'Pragati Patil (M.Sc, B.Ed, M.A English)',
+
+  duration: 'Lifetime Recorded Access',
+
+  mode: 'Online',
+
+  price: 699,
+
+  features: [
+    'Complete English Grammar',
+    'Basic to Advanced',
+    'Short Tricks & Techniques',
+    'Previous Year Questions',
+    'Updated Study Material',
+    'Recorded Lectures',
+    'PDF Notes',
+    'Personal Mentorship',
+  ],
+
+  idealFor:
+    'Talathi, Police Bharti, Gramsevak, Health Department, Nagar Parishad, Vanrakshak and all Competitive Exams.',
+},
+  {
     slug: 'abhinandan-spoken-english',
     badge: '१००% मनी-बॅक हमी',
     image: posterSpokenEnglish,
@@ -67,7 +99,7 @@ export const courses = [
     instructor: 'प्रगती पाटील (M.Sc, B.Ed, M.A English)',
     duration: '४ महिने (पूर्ण कोर्स)',
     mode: 'ऑनलाइन — घरबसल्या शिका',
-    price: 499,
+    price: 3000,
     guarantee: 'शिकलात नाही तर १००% पैसे परत हमी',
     features: [
       'Recorded Lectures — घरबसल्या शिकण्याची मुभा',

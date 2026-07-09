@@ -9,16 +9,16 @@ export default function Notes() {
       <section className="page-hero">
         <div className="container">
           <span className="eyebrow">अभ्यास साहित्य</span>
-          <h1>डेमो नोट्स</h1>
+          <h1>Notes</h1>
           <p style={{ maxWidth: 640 }}>
-            प्रवेश घेण्यापूर्वी आमच्या हस्तलिखित नोट्सचा दर्जा अनुभवा — प्रत्येक विषयातील एक मोफत डेमो नोट डाउनलोड करा.
+            प्रवेश घेण्यापूर्वी आमच्या  notes दर्जा अनुभवा — प्रत्येक विषयातील एक मोफत डेमो नोट डाउनलोड करा.
           </p>
         </div>
       </section>
 
       <section className="section section--cream">
         <div className="container">
-          <SectionHeading eyebrow="विषयनिहाय नोट्स" title="मोफत डेमो नोट्स डाउनलोड करा" />
+          <SectionHeading eyebrow="विषयनिहाय नोट्स" title="मोफत डेमो notes डाउनलोड करा" />
           <div className="grid grid-3">
             {notes.map((n) => (
               <div className="note-card" key={n.id}>
