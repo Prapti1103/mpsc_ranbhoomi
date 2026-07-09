@@ -1,0 +1,99 @@
+.course-hero__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+}
+.course-hero__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--gold-300);
+  font-size: 13.5px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.course-hero__img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid rgba(251, 246, 233, 0.14);
+}
+
+.course-detail-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 48px;
+  align-items: flex-start;
+}
+.course-detail-main h2 { margin-top: 0; }
+.course-detail-main h3 { margin-top: 28px; font-size: 19px; }
+
+.pill-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.pill {
+  background: var(--cream-100);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--navy-900);
+}
+
+.check-list { display: flex; flex-direction: column; gap: 12px; }
+.check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--ink-700);
+}
+.check-list svg { color: var(--maroon-700); flex: none; margin-top: 3px; }
+
+.course-detail-side { position: sticky; top: 100px; }
+.course-detail-card { padding: 28px; }
+.course-detail-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.course-detail-card__price span {
+  font-family: var(--font-display);
+  font-size: 34px;
+  color: var(--navy-900);
+}
+.course-detail-card__price small { color: var(--ink-500); }
+
+.course-detail-card__variants {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.course-detail-card__variant {
+  display: flex;
+  justify-content: space-between;
+  background: var(--cream-50);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 14.5px;
+}
+.course-detail-card__variant strong { color: var(--maroon-700); }
+
+.course-detail-card p { font-size: 14.5px; margin: 0 0 8px; }
+.course-detail-card__guarantee {
+  color: var(--gold-700);
+  font-weight: 700;
+  background: rgba(203, 161, 53, 0.12);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin: 10px 0 18px !important;
+}
+
+@media (max-width: 980px) {
+  .course-hero__inner { grid-template-columns: 1fr; }
+  .course-detail-grid { grid-template-columns: 1fr; }
+  .course-detail-side { position: static; }
+}

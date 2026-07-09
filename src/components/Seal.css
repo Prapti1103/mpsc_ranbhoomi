@@ -1,0 +1,18 @@
+.seal {
+  display: inline-flex;
+}
+
+.seal-ring {
+  animation: seal-spin 46s linear infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes seal-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .seal-ring { animation: none; }
+}

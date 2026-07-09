@@ -1,0 +1,36 @@
+.note-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+.note-card__icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: rgba(122, 17, 48, 0.1);
+  color: var(--maroon-700);
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.note-card h3 { font-size: 16.5px; margin: 6px 0 0; }
+.note-card p { font-size: 13.5px; color: var(--ink-500); margin: 0 0 12px; }
+.note-card .btn { margin-top: 4px; }
+.note-card__soon {
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-300);
+  background: var(--cream-100);
+  padding: 8px 14px;
+  border-radius: 999px;
+  width: 100%;
+  text-align: center;
+}
