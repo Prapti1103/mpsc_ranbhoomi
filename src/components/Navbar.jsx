@@ -12,6 +12,7 @@ const links = [
   { to: '/demo-lectures', label: 'डेमो लेक्चर्स' },
   { to: '/notes', label: 'नोट्स' },
   { to: '/about', label: 'आमच्याबद्दल' },
+  { to: '/feedback', label: 'Feedback' },
   { to: '/contact', label: 'संपर्क' },
 ]
 

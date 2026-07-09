@@ -12,7 +12,7 @@ import DemoLectures from './pages/DemoLectures.jsx'
 import Notes from './pages/Notes.jsx'
 import Contact from './pages/Contact.jsx'
 import NotFound from './pages/NotFound.jsx'
-
+import Feedback from './pages/Feedback.jsx'
 function ScrollToTop() {
   const { pathname } = useLocation()
   useEffect(() => {
@@ -36,6 +36,7 @@ export default function App() {
           <Route path="/demo-lectures" element={<DemoLectures />} />
           <Route path="/notes" element={<Notes />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/feedback" element={<Feedback />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
